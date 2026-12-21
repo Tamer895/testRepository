@@ -16,7 +16,7 @@ public class Main {
         System.out.print("Enter study hours: ");
         student.setStudyHours(scanner.nextDouble());
 
-        System.out.print("Active (true/false): ");
+        System.out.print("Active true/false: ");
         student.setActive(scanner.nextBoolean());
 
 
@@ -53,8 +53,8 @@ public class Main {
 
         Student[] students = {
                 student,
-                new Student("Ali", 2, true),
-                new Student("Anna", 3, true)
+                new Student("Askhat", 2, true),
+                new Student("Sungat", 3, true)
         };
 
         for (Student s : students) {
